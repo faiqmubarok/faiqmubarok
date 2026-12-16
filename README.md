@@ -49,7 +49,7 @@ I enjoy exploring the intersection of technology, creativity, and problem-solvin
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=faiqmubarok&show_icons=true&theme=transparent&hide_border=true&title_color=60A5FA&icon_color=60A5FA&text_color=C9D1D9" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faiqmubarok&layout=compact&theme=transparent&hide_border=true&title_color=60A5FA&text_color=C9D1D9" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faiqmubarok&layout=compact&hide=html&theme=transparent&hide_border=true&title_color=60A5FA&text_color=C9D1D9" alt="Top Languages" />
 
 <br/>
 
