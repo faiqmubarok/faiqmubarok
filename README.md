@@ -1,70 +1,84 @@
-<h1 align="center">Hi there 👋, I'm Faiq</h1>
-<p align="center">
-  A passionate fullstack developer who enjoys building things that live on the web.
-</p>
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=230&section=header&text=Muhammad%20Faiq%20Mubarok&fontSize=42&fontColor=F8FAFC&fontAlignY=38&animation=fadeIn&desc=Product%20Engineer&descSize=16&descColor=BFDBFE&descAlignY=60" alt="Header" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=550&lines=Building+ideas+into+digital+products.;Creative+thinker.+Analytical+mind.;Always+learning%2C+building%2C+innovating." alt="Typing SVG" />
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=faiqmubarok&label=Profile%20Views&color=2563EB&style=flat-square)
+![Followers](https://img.shields.io/github/followers/faiqmubarok?label=Followers&style=flat-square&color=2563EB&labelColor=0D1117)
+
+</div>
 
 ---
 
-## 💫 About Me
+### `> whoami`
 
-I'm a software developer who thrives on turning ideas into scalable, user-friendly digital experiences.  
-I began my journey exploring both frontend and backend development — and along the way, I found joy in understanding how systems work holistically.
+I'm a **Product Engineer** passionate about building digital products that solve real-world problems.
+I enjoy exploring the intersection of technology, creativity, and problem-solving — from understanding user needs to designing, developing, and delivering software products.
 
-Lately, I’ve been focused on:
-
-- Structuring modern web applications  
-- Improving backend scalability and architecture  
-- Building real-time and event-driven features  
-- Writing clean, maintainable, and thoughtful code  
-
-I enjoy collaborating with others, learning new perspectives, and continuously refining my craft — because building software is not just about code, but solving meaningful problems with care.
+- 🔭 Building end-to-end digital experiences
+- 🧠 Exploring modern web technologies and software architecture
+- 💡 Turning ideas into practical solutions
 
 ---
 
-## 🌐 Find Me Around the Web
+### `> tech_stack`
 
-<p align="left">
-  <a href="mailto:faiqmubarok@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/mfaiqmubarok"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.instagram.com/faiqmubarok._/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" /></a>
-</p>
+<div align="center">
 
----
+**Frontend**
 
-## 🛠️ Technologies I Use
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite&theme=dark" alt="Frontend" />
 
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=prisma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-</p>
+**Backend & Database**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,prisma&theme=dark" alt="Backend" />
+
+**Tools & Technologies**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,figma,vscode,postman,vercel&theme=dark" alt="Tools" />
+
+</div>
 
 ---
 
-## 📈 GitHub Stats
+### `> github_stats`
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=faiqmubarok&theme=tokyonight&show_icons=true&hide_border=false&count_private=true" />
-  <br/><br/>
-  <img src="https://github-readme-streak-stats.vercel.app/?user=faiqmubarok&theme=tokyonight&hide_border=false" />
-  <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=faiqmubarok&layout=compact&theme=tokyonight&hide_border=false&langs_count=10&cache_seconds=60&exclude_repo=Ukost-Project,adminUkost,RoadwaveWebsite" />
-</p>
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=faiqmubarok&show_icons=true&theme=transparent&hide_border=true&title_color=60A5FA&icon_color=60A5FA&text_color=C9D1D9" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faiqmubarok&layout=compact&theme=transparent&hide_border=true&title_color=60A5FA&text_color=C9D1D9" alt="Top Languages" />
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=faiqmubarok&theme=transparent&hide_border=true&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=94A3B8&currStreakNum=E2E8F0&sideNums=E2E8F0&dates=94A3B8" alt="Streak" />
+
+</div>
 
 ---
 
-<p align="center"><em>“Simplicity is the soul of efficiency.” – Austin Freeman</em></p>
+### `> contribution_activity`
 
-<p align="center">Built with ❤️ by Faiq</p>
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/faiqmubarok/faiqmubarok/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/faiqmubarok/faiqmubarok/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/faiqmubarok/faiqmubarok/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+**Building meaningful things, one commit at a time.**
+<br/>
+<sub>Designed with curiosity and built with code.</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:1E3A8A,100:0F172A&height=140&section=footer&reversal=true" alt="Footer" />
+
+</div>
